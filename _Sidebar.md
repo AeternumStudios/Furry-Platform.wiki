@@ -1,1 +1,1 @@
-`<iframe src="https://discordapp.com/widget?id=356013688395661312&theme=light" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>`
+<iframe src="https://discordapp.com/widget?id=356013688395661312&theme=light" width="350" height="500" allowtransparency="true" frameborder="0"></iframe>

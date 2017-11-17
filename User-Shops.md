@@ -1,0 +1,1 @@
+This page will describe user shops and how to use them.

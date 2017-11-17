@@ -1,0 +1,1 @@
+This page will describe the chat system and how to use it.

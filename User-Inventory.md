@@ -1,0 +1,1 @@
+This page will describe the User inventory and how to use it.
